@@ -1,0 +1,32 @@
+# ============================================================
+# GPU-Accelerated Environment Requirements
+# Framework Target: TF 2.16.1 + PennyLane 0.36.0 + CUDA 12.1
+# ============================================================
+
+
+# ============================================================
+# GPU-Accelerated Environment Requirements (Windows-Safe)
+# ============================================================
+
+# ── Core Machine Learning Architecture ────────────────────────
+tensorflow==2.16.1
+
+# ── Quantum Computing Subsystem ───────────────────────────────
+pennylane==0.36.0
+pennylane-lightning==0.36.0
+
+# ── Data Processing & Mathematical Utilities ──────────────────
+numpy==1.26.4
+scikit-learn==1.4.2
+pandas==2.2.2
+scipy==1.13.0
+h5py==3.11.0
+protobuf==4.25.3
+
+# ── Data Visualisation ────────────────────────────────────────
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# ── External Repositories ─────────────────────────────────────
+kagglehub>=0.2.5
+

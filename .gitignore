@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+gpu_tf216_cuda12/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow/PyTorch cache
+.cache/
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
